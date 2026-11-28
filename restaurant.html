@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Cucina</title>
+    <link rel="stylesheet" href="restaurant.css">
+</head>
+
+<body>
+    <section class="hero">
+        <h1>Bella Cucina</h1>
+        <p>Fresh pasta, made every day</p>
+        <a href="#menu">See the menu</a>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="item">
+                <h3>Carbonara</h3>
+                <p>$12</p>
+            </div>
+            <div class="item">
+                <h3>Lasagna</h3>
+                <p>$14</p>
+            </div>
+            <div class="item">
+                <h3>Pesto</h3>
+                <p>$11</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Book a table</h2>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name">
+
+            <label for="date">Date</label>
+            <input type="date" id="date">
+
+            <label for="guests">Guests</label>
+            <input type="number" id="guests" min="1" max="10">
+
+            <button type="submit">Reserve</button>
+        </form>
+    </section>
+</body>
+
+</html>
